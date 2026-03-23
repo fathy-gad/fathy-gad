@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋, I'm Fathy Gad
 
-<!--
-**fathy-gad/fathy-gad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 IT Support & System Administration Enthusiast  
+🌍 Based in Egypt | Seeking opportunities in Germany 🇩🇪  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🔧 Passionate about IT Support & Troubleshooting  
+- 🖥️ Learning System Administration & Networking  
+- ⚡ Interested in Windows Server, Active Directory & Networks  
+- 📈 Always improving my technical skills  
+
+---
+
+## 🛠️ Skills
+- IT Support  
+- System Administration  
+- Networking  
+- Windows Server  
+- Active Directory  
+- Troubleshooting  
+
+---
+
+## 📂 Projects
+- 🔹 IT Support Tools (Coming Soon)
+- 🔹 Network Troubleshooting Scripts (Coming Soon)
+- 🔹 Windows Server Lab (Coming Soon)
+
+---
+
+## 📫 Contact Me
+- LinkedIn: https://www.linkedin.com/in/yourname  
+
+---
+
+## ⚡ Fun Fact
+I love solving technical problems and learning new technologies every day 🚀
