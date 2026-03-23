@@ -1,6 +1,6 @@
 # Hi 👋, I'm Fathy Gad
 
-💻 IT Support & System Administration Enthusiast  
+💻 IT Support Specialist | System Administration | Networking | Troubleshooting | Passionate about learning & building real-world IT solutions
 🌍 Based in Egypt | Seeking opportunities in Germany 🇩🇪  
 
 ---
